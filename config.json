@@ -1,0 +1,14 @@
+{
+  "url": "https://selfcare.hutch.lk/selfcare/login.html",
+  "intervalSeconds": 15,
+  "timeoutSeconds": 10,
+  "minRetrySeconds": 5,
+  "maxRetrySeconds": 60,
+  "log": {
+    "enabled": true,
+    "file": "logs/netpulsed.log",
+    "maxBytes": 1048576,
+    "maxFiles": 5
+  },
+  "speedTestUrl": "https://speed.cloudflare.com/__down?bytes=10000000"
+}

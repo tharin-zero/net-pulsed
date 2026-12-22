@@ -1,0 +1,30 @@
+{
+  "name": "netpulsed",
+  "version": "1.0.0",
+  "description": "Reliable Windows background keepalive tool that pings a URL over each active physical network connection (Wi-Fi / USB tethering) independently.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "once": "node src/index.js --once",
+    "list": "node src/index.js --list",
+    "verify": "node src/index.js --verify",
+    "speed": "node src/index.js --speed",
+    "test": "node --check src/index.js && node --check src/config.js && node --check src/adapters.js && node --check src/requester.js && node --check src/runner.js && node --check src/monitor.js && node --check src/logger.js && node --check src/speedtest.js && node --check src/verify.js && echo OK"
+  },
+  "keywords": [
+    "windows",
+    "keepalive",
+    "tethering",
+    "wifi",
+    "network",
+    "ping"
+  ],
+  "type": "commonjs",
+  "bin": {
+    "netpulsed": "src/index.js"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
