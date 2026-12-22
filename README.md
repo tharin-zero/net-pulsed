@@ -1,5 +1,7 @@
 ﻿# netpulsed
 
+**netpulsed** is a Windows Node.js background keepalive tool that sends independent HTTP(S) pings through each active physical network adapter (Wi-Fi, USB tethering, Ethernet) so every connection stays active.
+
 `netpulsed` is a small, reliable Windows-focused Node.js tool that keeps internet connections alive by sending a keepalive HTTP(S) GET request over **each active physical IPv4 connection independently** (for example Wi-Fi + USB tethering).
 
 It binds each request to the adapter's local IPv4 address (`localAddress`, `family: 4`), runs each connection on its own schedule, logs results, and can verify which public IP each adapter actually exits through.
@@ -245,3 +247,4 @@ If a `ping.js` already exists in this project, it can be reused as a reference/l
 - **Requests fail on one adapter:** check the log for the error code (DNS, timeout, route, firewall). Confirm the adapter has internet access.
 - **Both adapters show same public IP in `--verify`:** binding may be fine, but Windows routing/NAT is using the same upstream. Adjust interface metrics/routes or network setup if you need true separation.
 - **Corporate/VPN adapters:** VPN/virtual adapters are intentionally skipped to avoid routing keepalives through tunnels.
+
